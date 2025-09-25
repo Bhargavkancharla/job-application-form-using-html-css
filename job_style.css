@@ -1,0 +1,83 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.box{
+    border: 2px solid black;
+    height: 720px;
+    width: 700px;
+    margin-top: 70px;
+    margin-left: 370px;
+    margin-right: 30px;
+    margin-bottom: 30px;
+}
+.box h1{
+    margin-top: 20px;
+    margin-left: 50px;
+}
+.box hr{
+    margin-left: 50px;
+    margin-right: 70px;
+    margin-top: 10px;
+}
+.box p{
+    margin-left: 50px;
+    margin-top: 10px;
+    font-size: large;
+}
+.box h4{
+    margin-left: 50px;
+    margin-top: 10px;
+}
+.box input[type=text]{
+    margin-left: 50px;
+    height: 20px;
+    width: 230px;
+    margin-top: 10px;
+}
+.box input[type=email]{
+    margin-left: 50px;
+    height:20px;
+    width: 520px;
+}
+.box select{
+    margin-left: 50px;
+    margin-top: 10px;
+    height: 20px;
+    width: 260px;
+}
+.box input[type=date]{
+    margin-left: 20px;
+    height: 17px;
+    width: 236px;
+}
+.box input[type=radio]{
+    margin-left: 50px;
+    margin-top: 10px;
+}
+.box input[type=link]{
+    margin-left: 50px;
+    margin-top: 10px;
+    height: 18px;
+    width: 250px;
+}
+.box input[type=file]{
+    margin-left: 25px;
+}
+.box .inbox input[type=text]{
+    width:520px;
+}
+.box input[type=button]{
+    margin-left: 50px;
+    margin-top: 20px;
+    height:35px;
+    width: 90px;
+}
+#apply{
+    background-color: blue;
+    color: white;
+}
+#apply:hover{
+    background-color: rgb(70, 70, 201);
+    cursor: pointer;
+}
